@@ -1,0 +1,9 @@
+#course instructor 
+class teacher:
+    def fun():
+      list_teacher=[{"name":"joti","skills":["c","c++","python"],"experince":4,"feedback":4.7},{"name":"tannu","skills":["c++","python"],"experince":1,"feedback":4}]
+      for i in list_teacher:
+        for j in  i["skills"]:
+            print(j)
+t=teacher()
+t.fun()

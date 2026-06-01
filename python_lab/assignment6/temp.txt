@@ -1,0 +1,22 @@
+Over the years, Bollywood scripts have evolved to reflect
+changing audience preferences and societal trends. While 
+traditional Bollywood films were often characterized by 
+melodrama, song-and-dance sequences, and formulaic plots,
+contemporary scripts showcase a more diverse range of genres,
+storytelling techniques, and thematic depth. Filmmakers are
+experimenting with unconventional narratives, complex 
+characters, and socially relevant themes, paving the way 
+for a new era of Bollywood cinema.
+with open ("file.txt","r") as f:
+    line=f.readlines()
+j=0
+for i in line:
+    j+=1
+j=j/2
+line_end=line[:int(j)]
+line_start=line[int(j):]
+with open ("file.txt","w") as f:
+    f.write(line_start)
+    f.write(line_end)
+
+

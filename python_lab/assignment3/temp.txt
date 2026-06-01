@@ -1,0 +1,2 @@
+if(sorted(string1)==sorted(string2)and string1[i]!=string2[i]):
+           return True
